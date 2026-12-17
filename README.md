@@ -6,10 +6,8 @@ Northfield Tech is a fictional institute of technology, also used in Weeks 1 to 
 
 | Item | Link |
 |---|---|
-| GitHub Repository | https://github.com/YOUR-USERNAME/northfield-tech |
-| Live Website (GitHub Pages) | https://YOUR-USERNAME.github.io/northfield-tech/ |
-
-> Replace `YOUR-USERNAME` with your GitHub user name after you create the repository (see **Publish with GitHub Pages** below).
+| GitHub Repository | https://github.com/Sann123-hub/northfield-tech |
+| Live Website (GitHub Pages) | https://sann123-hub.github.io/northfield-tech/ |
 
 **Student:** San  
 **Submitted documents:** `docs/task1-project-plan.md`, `docs/task5-presentation-report.md`, `docs/task6-reflection.md`
@@ -124,7 +122,7 @@ The repository history is split into small commits, one per feature:
 2. In the project folder, connect the remote and push the `main` branch:
 
    ```bash
-   git remote add origin https://github.com/YOUR-USERNAME/northfield-tech.git
+   git remote add origin https://github.com/Sann123-hub/northfield-tech.git
    git push -u origin main
    ```
 
@@ -137,8 +135,7 @@ The repository history is split into small commits, one per feature:
 
 3. In the repository, open **Settings → Pages**.
 4. Under **Build and deployment**, choose **Deploy from a branch**, branch **main**, folder **/ (root)**, then click **Save**.
-5. Wait about one minute. The site is live at `https://YOUR-USERNAME.github.io/northfield-tech/`.
-6. Replace `YOUR-USERNAME` in this README and in `docs/task5-presentation-report.md` with your real user name, then commit and push. The `.nojekyll` file at the root tells GitHub Pages to serve the files without running Jekyll.
+5. Wait about one minute. The site is live at `https://sann123-hub.github.io/northfield-tech/`. The `.nojekyll` file at the root tells GitHub Pages to serve the files without running Jekyll.
 
 ## Testing
 

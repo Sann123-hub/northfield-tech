@@ -30,11 +30,11 @@ Semantic HTML5, modern CSS (Flexbox, CSS Grid, custom properties and media queri
 
 ## GitHub Repository
 
-https://github.com/YOUR-USERNAME/northfield-tech
+https://github.com/Sann123-hub/northfield-tech
 
 ## Live Website
 
-https://YOUR-USERNAME.github.io/northfield-tech/
+https://sann123-hub.github.io/northfield-tech/
 
 ## Challenges Faced
 

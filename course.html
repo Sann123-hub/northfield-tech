@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<!--
+  Week 4 Final Project: Northfield Tech — Online Course Website
+  Course detail page: reads the ?slug= part of the address and fills the page
+  from the catalogue in js/data.js. Unknown or missing slugs show a friendly
+  "Course not found" panel with a link back to the catalogue.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Course details at Northfield Tech: what you will learn, the module plan, fees, seats and the next intake date.">
+  <title>Course details | Northfield Tech &mdash; Online Course Website</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/course.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true">N</span>
+        <span class="brand__text">Northfield Tech <small>Institute of Technology</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="courses.html" aria-current="page">Courses</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn--amber btn--sm site-nav__cta" href="admissions.html#apply">Apply now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <div class="wrap">
+
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li aria-current="page" id="crumb-title">Course details</li>
+        </ol>
+      </nav>
+
+      <!-- Shown when the address has no course or an unknown course -->
+      <div class="empty-state" id="course-error" hidden>
+        <strong>Course not found</strong>
+        <p>We could not find the course you asked for. The link may be incomplete, or the course may have moved.</p>
+        <a class="btn btn--primary btn--sm" href="courses.html">Browse all courses</a>
+      </div>
+
+      <!-- Filled in by js/course.js -->
+      <div id="course-content" hidden>
+
+        <header class="detail-hero cat--computing" id="detail-hero">
+          <div class="detail-hero__top">
+            <span id="course-category">Category</span>
+            <span class="detail-hero__code" id="course-code">Code</span>
+          </div>
+          <h1 id="course-title">Course title</h1>
+          <p class="detail-hero__summary" id="course-summary">Course summary.</p>
+          <div class="detail-hero__meta">
+            <span class="tag tag--light" id="course-level">Level</span>
+            <span class="tag tag--light" id="course-duration">Duration</span>
+            <span class="tag tag--light" id="course-intake-tag">Next intake</span>
+          </div>
+        </header>
+
+        <div class="detail-grid">
+
+          <article class="detail-main card">
+            <h2>About this course</h2>
+            <p id="course-description"></p>
+
+            <h3>What you will learn</h3>
+            <ul class="tick-list" id="course-outcomes"></ul>
+
+            <h3>Course modules</h3>
+            <ol class="module-list" id="course-modules"></ol>
+          </article>
+
+          <aside class="detail-aside" aria-label="Quick facts and application">
+            <div class="card detail-aside__card">
+              <h2 class="aside-title">Quick facts</h2>
+              <dl class="fact-list">
+                <div><dt>Course code</dt><dd id="fact-code">&ndash;</dd></div>
+                <div><dt>Category</dt><dd id="fact-category">&ndash;</dd></div>
+                <div><dt>Level</dt><dd id="fact-level">&ndash;</dd></div>
+                <div><dt>Duration</dt><dd id="fact-duration">&ndash;</dd></div>
+                <div><dt>Fee</dt><dd id="fact-fee">&ndash;</dd></div>
+                <div><dt>Seats</dt><dd id="fact-seats">&ndash;</dd></div>
+                <div><dt>Next intake</dt><dd id="fact-intake">&ndash;</dd></div>
+                <div><dt>Student rating</dt><dd id="fact-rating">&ndash;</dd></div>
+              </dl>
+              <div class="detail-aside__actions">
+                <a class="btn btn--primary" id="apply-link" href="admissions.html">Apply for this course</a>
+                <button class="btn btn--quiet save-btn" id="save-btn" type="button" data-label="Save course" aria-pressed="false">Save course</button>
+              </div>
+              <p class="field__hint">Fees can be paid in two instalments. Select <a href="contact.html">Contact</a> if you have a question.</p>
+            </div>
+          </aside>
+
+        </div>
+
+        <p class="note">
+          <strong>Still deciding?</strong> <a href="courses.html">Compare all nine courses</a> or
+          <a href="admissions.html#apply">start your application</a> for the January 2027 intake.
+        </p>
+
+      </div>
+
+      <noscript>
+        <p class="alert alert--warn">JavaScript is turned off, so the course details cannot load. Turn on JavaScript and refresh this page, or <a href="courses.html">open the course catalogue</a>.</p>
+      </noscript>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__grid">
+      <div>
+        <p class="site-footer__heading">Northfield Institute of Technology</p>
+        <p>A fictional institute created for the Web Development Internship final project. Nine courses in computing, business, design and engineering.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <p class="site-footer__heading">Explore</p>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="site-footer__heading">Contact</p>
+        <address>
+          14 College Road, Northfield,<br>
+          Gujarat 395001, India<br>
+          <a href="tel:+912615550142">+91 261 555 0142</a><br>
+          <a href="mailto:admissions@northfield.edu.in">admissions@northfield.edu.in</a>
+        </address>
+      </div>
+    </div>
+    <div class="wrap site-footer__bottom">
+      <p>&copy; 2026 Northfield Institute of Technology &middot; Fictional institute for coursework</p>
+      <p>Final project by San &middot; Web Development Internship &middot; Week 4</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/site.js" defer></script>
+  <script src="js/course.js" defer></script>
+</body>
+</html>

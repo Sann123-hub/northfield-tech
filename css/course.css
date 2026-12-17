@@ -1,0 +1,264 @@
+/* ==========================================================================
+   Week 4 Final Project: Northfield Tech — Online Course Website
+   course.css — styles for course.html only (breadcrumb, detail banner,
+                module list, quick facts card). Shared styles are in base.css.
+   ========================================================================== */
+
+
+/* --------------------------------------------------------------------------
+   1. Breadcrumb
+   -------------------------------------------------------------------------- */
+.crumbs {
+  margin-bottom: 1.2rem;
+  font-size: 0.84rem;
+}
+
+.crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.6rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--ink-soft);
+}
+
+.crumbs li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0;
+}
+
+.crumbs li + li::before {
+  content: "/";
+  color: #9fb0c1;
+}
+
+.crumbs a {
+  color: var(--teal-600);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.crumbs a:hover {
+  text-decoration: underline;
+}
+
+.crumbs [aria-current="page"] {
+  color: var(--navy-900);
+  font-weight: 700;
+}
+
+
+/* --------------------------------------------------------------------------
+   2. Detail banner (colour class comes from the course category)
+   -------------------------------------------------------------------------- */
+.detail-hero {
+  margin-bottom: 1.4rem;
+  padding: 2rem 2.1rem;
+  border-radius: var(--radius-lg);
+  color: #ffffff;
+  box-shadow: var(--shadow-md);
+}
+
+.detail-hero__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin-bottom: 0.6rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+.detail-hero__code {
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+  opacity: 0.92;
+}
+
+.detail-hero h1 {
+  margin-bottom: 0.5rem;
+  color: #ffffff;
+  font-size: clamp(1.7rem, 3.6vw, 2.4rem);
+}
+
+.detail-hero__summary {
+  max-width: 62ch;
+  margin-bottom: 1rem;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 1.04rem;
+}
+
+.detail-hero__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.tag--light {
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  background: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+}
+
+
+/* --------------------------------------------------------------------------
+   3. Two-column layout: main article and quick facts aside
+   -------------------------------------------------------------------------- */
+.detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  gap: 1.4rem;
+  align-items: start;
+}
+
+.detail-main {
+  min-width: 0;
+}
+
+.detail-main h2 {
+  font-size: 1.4rem;
+}
+
+.detail-main h3 {
+  margin-top: 1.4rem;
+}
+
+.tick-list {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.tick-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  margin: 0;
+  font-size: 0.94rem;
+}
+
+.tick-list li::before {
+  content: "\2713";
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  border-radius: 50%;
+  background: var(--teal-100);
+  color: var(--teal-600);
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.module-list {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: module;
+}
+
+.module-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #f8fafc;
+  font-size: 0.92rem;
+  counter-increment: module;
+}
+
+.module-list li::before {
+  content: counter(module, decimal-leading-zero);
+  flex: 0 0 auto;
+  padding-top: 1px;
+  color: var(--teal-600);
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.detail-aside {
+  min-width: 0;
+}
+
+.detail-aside__card {
+  position: sticky;
+  top: 92px;
+}
+
+.aside-title {
+  font-size: 1.2rem;
+}
+
+.fact-list {
+  display: grid;
+  margin: 0 0 1rem;
+}
+
+.fact-list > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.fact-list > div:last-child {
+  border-bottom: 0;
+}
+
+.fact-list dt {
+  color: var(--ink-soft);
+  font-size: 0.84rem;
+}
+
+.fact-list dd {
+  margin: 0;
+  color: var(--navy-900);
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-align: right;
+}
+
+.detail-aside__actions {
+  display: grid;
+  gap: 0.55rem;
+  margin-bottom: 0.8rem;
+}
+
+.detail-aside__actions .btn {
+  width: 100%;
+}
+
+
+/* --------------------------------------------------------------------------
+   4. Responsive rules for the course detail page
+   -------------------------------------------------------------------------- */
+@media (max-width: 900px) {
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-aside__card {
+    position: static;
+  }
+
+  .detail-hero {
+    padding: 1.5rem 1.4rem;
+  }
+}

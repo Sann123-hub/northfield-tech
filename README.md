@@ -115,6 +115,7 @@ The repository history is split into small commits, one per feature:
 7. Add contact page with validated form and FAQ
 8. Add planning documents, report, reflection and README
 9. Add screenshots
+10. Use the real repository and live website links
 
 ## Publish with GitHub Pages
 

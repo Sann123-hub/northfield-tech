@@ -109,6 +109,9 @@
     form.hidden = true;
     success.hidden = false;
     success.focus();
+    if (window.NF && window.NF.showToast) {
+      window.NF.showToast('Message recorded. We will reply within two working days.', 'success');
+    }
   }
 
   /* ---- Event listeners ---------------------------------------------------- */

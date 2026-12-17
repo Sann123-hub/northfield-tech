@@ -24,6 +24,9 @@
         <span class="brand__mark" aria-hidden="true">N</span>
         <span class="brand__text">Northfield Tech <small>Institute of Technology</small></span>
       </a>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark theme">
+        <span class="theme-toggle__icon" aria-hidden="true">&#9790;</span>
+      </button>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <span class="nav-toggle__bars" aria-hidden="true"></span>
         <span class="nav-toggle__label">Menu</span>
@@ -148,12 +151,29 @@
         </address>
       </div>
     </div>
+    <div class="wrap newsletter">
+      <div class="newsletter__inner">
+        <div class="newsletter__text">
+          <p class="newsletter__title">Stay in the loop</p>
+          <p class="newsletter__hint">Get updates on new courses, intakes and scholarships. No spam.</p>
+        </div>
+        <form class="newsletter-form" novalidate>
+          <div class="newsletter-form__field">
+            <input class="input" type="email" name="email" placeholder="you@example.com" aria-label="Email address" required>
+            <span class="newsletter-error" aria-live="polite"></span>
+          </div>
+          <button class="btn btn--amber btn--sm" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
     <div class="wrap site-footer__bottom">
       <p>&copy; 2026 Northfield Institute of Technology &middot; Fictional institute for coursework</p>
       <p>Final project by San &middot; Web Development Internship &middot; Week 4</p>
     </div>
   </footer>
 
+  <div id="toast-host" aria-live="polite" aria-atomic="true"></div>
+  <button class="back-to-top" type="button" aria-label="Back to top">&#8593;</button>
   <script src="js/data.js" defer></script>
   <script src="js/site.js" defer></script>
   <script src="js/course.js" defer></script>

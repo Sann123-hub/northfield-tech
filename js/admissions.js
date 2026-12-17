@@ -166,6 +166,9 @@
     form.hidden = true;
     success.hidden = false;
     success.focus();
+    if (window.NF && window.NF.showToast) {
+      window.NF.showToast('Application received. Keep your reference number.', 'success');
+    }
   }
 
   /* ---- Event listeners ---------------------------------------------------- */

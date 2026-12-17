@@ -24,6 +24,9 @@
         <span class="brand__mark" aria-hidden="true">N</span>
         <span class="brand__text">Northfield Tech <small>Institute of Technology</small></span>
       </a>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark theme">
+        <span class="theme-toggle__icon" aria-hidden="true">&#9790;</span>
+      </button>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <span class="nav-toggle__bars" aria-hidden="true"></span>
         <span class="nav-toggle__label">Menu</span>
@@ -76,19 +79,19 @@
     <section class="wrap stats" aria-label="Northfield Tech at a glance">
       <div class="stats__row">
         <div class="stat">
-          <span class="stat__value">9</span>
+          <span class="stat__value" data-count="9">0</span>
           <span class="stat__label">Career-focused courses</span>
         </div>
         <div class="stat">
-          <span class="stat__value">1,200+</span>
+          <span class="stat__value" data-count="1200" data-suffix="+">0</span>
           <span class="stat__label">Students on campus</span>
         </div>
         <div class="stat">
-          <span class="stat__value">94%</span>
+          <span class="stat__value" data-count="94" data-suffix="%">0</span>
           <span class="stat__label">Placement support rate</span>
         </div>
         <div class="stat">
-          <span class="stat__value">48</span>
+          <span class="stat__value" data-count="48">0</span>
           <span class="stat__label">Industry mentors</span>
         </div>
       </div>
@@ -144,6 +147,48 @@
       <noscript>
         <p class="alert alert--warn">JavaScript is turned off, so the featured courses cannot load here. <a href="courses.html">Open the course catalogue</a> and turn on JavaScript to use it.</p>
       </noscript>
+    </section>
+
+
+    <!-- Testimonials -->
+    <section class="wrap section testimonials" id="testimonials" aria-labelledby="testimonials-title">
+      <header class="section-head">
+        <p class="eyebrow">Student voices</p>
+        <h2 id="testimonials-title">What our students say</h2>
+        <p>Real stories from graduates of the January 2026 intake.</p>
+      </header>
+      <div class="testimonial-grid">
+        <article class="testimonial">
+          <p class="testimonial__quote">The projects in the web development diploma gave me a portfolio that helped me get my first job as a front-end developer.</p>
+          <div class="testimonial__author">
+            <span class="testimonial__avatar" aria-hidden="true">AR</span>
+            <div>
+              <p class="testimonial__name">Aarav Rao</p>
+              <p class="testimonial__role">Full-Stack Web Development, 2026</p>
+            </div>
+          </div>
+        </article>
+        <article class="testimonial">
+          <p class="testimonial__quote">The mentors give honest feedback. I learned to design and ship a real app in twelve weeks.</p>
+          <div class="testimonial__author">
+            <span class="testimonial__avatar" aria-hidden="true">PM</span>
+            <div>
+              <p class="testimonial__name">Priya Mehta</p>
+              <p class="testimonial__role">UI/UX Design with Figma, 2026</p>
+            </div>
+          </div>
+        </article>
+        <article class="testimonial">
+          <p class="testimonial__quote">Small classes meant I could ask questions. The data course turned my spreadsheet skills into a career.</p>
+          <div class="testimonial__author">
+            <span class="testimonial__avatar" aria-hidden="true">SK</span>
+            <div>
+              <p class="testimonial__name">Sanjay Kumar</p>
+              <p class="testimonial__role">Python for Data Analytics, 2026</p>
+            </div>
+          </div>
+        </article>
+      </div>
     </section>
 
     <!-- Campus life -->
@@ -208,12 +253,29 @@
         </address>
       </div>
     </div>
+    <div class="wrap newsletter">
+      <div class="newsletter__inner">
+        <div class="newsletter__text">
+          <p class="newsletter__title">Stay in the loop</p>
+          <p class="newsletter__hint">Get updates on new courses, intakes and scholarships. No spam.</p>
+        </div>
+        <form class="newsletter-form" novalidate>
+          <div class="newsletter-form__field">
+            <input class="input" type="email" name="email" placeholder="you@example.com" aria-label="Email address" required>
+            <span class="newsletter-error" aria-live="polite"></span>
+          </div>
+          <button class="btn btn--amber btn--sm" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
     <div class="wrap site-footer__bottom">
       <p>&copy; 2026 Northfield Institute of Technology &middot; Fictional institute for coursework</p>
       <p>Final project by San &middot; Web Development Internship &middot; Week 4</p>
     </div>
   </footer>
 
+  <div id="toast-host" aria-live="polite" aria-atomic="true"></div>
+  <button class="back-to-top" type="button" aria-label="Back to top">&#8593;</button>
   <script src="js/data.js" defer></script>
   <script src="js/site.js" defer></script>
   <script src="js/home.js" defer></script>

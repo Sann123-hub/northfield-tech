@@ -29,10 +29,18 @@ Northfield Tech is a fictional institute of technology, also used in Weeks 1 to 
 - **Semantic HTML**: `header`, `nav`, `main`, `section`, `article`, `aside`, `figure`, `table`, `address`, `footer`, skip link, labelled form fields.
 - **Responsive CSS**: Flexbox and CSS Grid layouts, custom properties, `clamp()` headings and media queries at 980px, 900px, 640px and 600px. Tested at 1280px, 768px and 390px wide.
 - **Mobile menu**: the navigation folds behind a **Menu** button on screens 900px or narrower. `aria-expanded` and the button label update when it opens or closes. Escape closes it.
+- **Colour theme**: a **theme toggle** in the header switches between light and dark mode. The choice is saved in `localStorage` (key `northfield.week4.theme.v1`) and applied on every page.
 - **Course catalogue**: search by title, category, level, code or summary; category pills; level filter; sort by popularity, fee, duration, rating or name; empty state with a clear-filters button.
-- **Saved courses**: each course card has a **Save** button. Saved slugs are stored as JSON in `localStorage` (key `northfield.week4.savedCourses.v1`) and stay after a refresh. The **Saved** pill shows only the shortlist.
+- **Saved courses**: each course card has a **Save** button. Saved slugs are stored as JSON in `localStorage` and stay after a refresh. The **Saved** pill shows only the shortlist.
+- **Course comparison**: tick **Compare** on up to three course cards. A sticky bar lists the chosen courses and a **Compare now** button builds a side-by-side comparison table (code, category, level, duration, fee, seats, rating, applicants, intake).
 - **Course detail page**: reads `?slug=` with `URLSearchParams`, fills the page from the shared catalogue, updates the page title, and links to admissions with the course pre-selected.
 - **Forms**: custom validation on submit and while typing, inline error messages, `aria-invalid`, focus on the first invalid field, character counter, clear-form button and a success card with a reference number.
+- **Testimonials**: a three-card testimonial section on the home page with student quotes and roles.
+- **FAQ accordion**: the contact page FAQ uses styled `<details>` elements with a plus/minus indicator.
+- **Newsletter**: a subscription form in the footer validates the email and stores subscribers in `localStorage`. A toast confirms the subscription.
+- **Toast notifications**: small pop-up messages confirm save, subscribe and form success actions.
+- **Animated counters**: the home page stats count up when they scroll into view.
+- **Back to top**: a floating button appears after scrolling and returns to the top smoothly.
 - **Builds DOM safely**: every card and list item is created with `createElement()` and `textContent` — no `innerHTML`. Card buttons use event delegation.
 - **No libraries, no build step**: plain HTML, CSS and JavaScript files. No inline styles and no inline scripts.
 

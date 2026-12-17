@@ -414,6 +414,17 @@
       footer.appendChild(saveButton);
     }
 
+    if (settings.showCompare) {
+      const compareLabel = el('label', 'compare-toggle');
+      const cb = document.createElement('input');
+      cb.type = 'checkbox';
+      cb.className = 'compare-checkbox';
+      cb.setAttribute('data-compare', course.slug);
+      compareLabel.appendChild(cb);
+      compareLabel.appendChild(document.createTextNode(' Compare'));
+      footer.appendChild(compareLabel);
+    }
+
     body.appendChild(footer);
     card.appendChild(body);
     return card;

@@ -1,0 +1,116 @@
+/* ==========================================================================
+   Week 4 Final Project: Northfield Tech — Online Course Website
+   admissions.css — styles for admissions.html only (steps, help card,
+                     success card). Shared styles are in base.css.
+   ========================================================================== */
+
+
+/* --------------------------------------------------------------------------
+   1. Four application steps
+   -------------------------------------------------------------------------- */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0 0 2.6rem;
+  padding: 0;
+  list-style: none;
+}
+
+.step {
+  min-width: 0;
+  margin: 0;
+  padding: 1.2rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.step__num {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  margin-bottom: 0.7rem;
+  border-radius: 50%;
+  background: var(--navy-900);
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.step h3 {
+  margin-bottom: 0.3rem;
+  font-size: 1.02rem;
+}
+
+.step p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+}
+
+
+/* --------------------------------------------------------------------------
+   2. Form, help card and success card
+   -------------------------------------------------------------------------- */
+.admissions-split {
+  margin-top: 0.2rem;
+  margin-bottom: 0.4rem;
+}
+
+.aside-help h2 {
+  font-size: 1.2rem;
+}
+
+.contact-list {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0 0 1.1rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9rem;
+}
+
+.contact-list li {
+  margin: 0;
+}
+
+.contact-list strong {
+  display: block;
+  color: var(--ink-soft);
+  font-size: 0.7rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.success-card__ref {
+  display: inline-block;
+  margin-bottom: 0.8rem;
+  padding: 0.55rem 0.9rem;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  background: #f1f5f9;
+}
+
+.success-card__ref strong {
+  font-family: "Cascadia Code", Consolas, "Courier New", monospace;
+  letter-spacing: 0.03em;
+}
+
+
+/* --------------------------------------------------------------------------
+   3. Responsive rules for the admissions page
+   -------------------------------------------------------------------------- */
+@media (max-width: 900px) {
+  .steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .steps {
+    grid-template-columns: 1fr;
+  }
+}

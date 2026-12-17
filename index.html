@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<!--
+  Week 4 Final Project: Northfield Tech — Online Course Website
+  Home page: hero, quick facts, features, featured courses (built by home.js),
+  campus life and a call to action.
+  Fictional institute used for the Web Development Internship.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Northfield Tech is a fictional institute offering nine career-focused courses in computing, business, design and engineering. Explore courses and apply for the January 2027 intake.">
+  <title>Home | Northfield Tech &mdash; Online Course Website</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true">N</span>
+        <span class="brand__text">Northfield Tech <small>Institute of Technology</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn--amber btn--sm site-nav__cta" href="admissions.html#apply">Apply now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow eyebrow--light">Admissions open &middot; January 2027 intake</p>
+          <h1>Learn the skills. <span class="hero__accent">Build the future.</span></h1>
+          <p class="hero__lead">
+            Northfield Tech is a career-focused institute with nine hands-on courses in computing,
+            business, design and engineering. Small classes, industry mentors and real projects from
+            the first week.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--amber" href="courses.html">Explore courses &rarr;</a>
+            <a class="btn btn--ghost-light" href="admissions.html">How to apply</a>
+          </div>
+          <ul class="hero__points">
+            <li>9 career-focused courses</li>
+            <li>Industry mentors</li>
+            <li>Placement support</li>
+          </ul>
+        </div>
+
+        <figure class="hero__media">
+          <img src="images/campus.jpg" alt="Students walking along the main path of the Northfield Institute campus" width="1248" height="832">
+          <figcaption class="hero__badge">
+            <strong>Next intake</strong>
+            <span>11 January 2027</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Quick facts -->
+    <section class="wrap stats" aria-label="Northfield Tech at a glance">
+      <div class="stats__row">
+        <div class="stat">
+          <span class="stat__value">9</span>
+          <span class="stat__label">Career-focused courses</span>
+        </div>
+        <div class="stat">
+          <span class="stat__value">1,200+</span>
+          <span class="stat__label">Students on campus</span>
+        </div>
+        <div class="stat">
+          <span class="stat__value">94%</span>
+          <span class="stat__label">Placement support rate</span>
+        </div>
+        <div class="stat">
+          <span class="stat__value">48</span>
+          <span class="stat__label">Industry mentors</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Northfield -->
+    <section class="wrap section" id="why">
+      <header class="section-head">
+        <p class="eyebrow">Why Northfield Tech</p>
+        <h2>Practical learning from day one</h2>
+        <p>Every course is built around projects, feedback and the skills employers ask for.</p>
+      </header>
+
+      <div class="feature-grid">
+        <article class="feature">
+          <span class="feature__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </span>
+          <h3>Project-based courses</h3>
+          <p>Each module ends with a real task: a website, a campaign, a prototype or a working device. You graduate with a portfolio, not just notes.</p>
+        </article>
+
+        <article class="feature">
+          <span class="feature__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </span>
+          <h3>Small classes and mentors</h3>
+          <p>Groups stay small, so teachers know your name. A working professional also guides each project and gives feedback on your work.</p>
+        </article>
+
+        <article class="feature">
+          <span class="feature__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          </span>
+          <h3>Career support</h3>
+          <p>Our placement cell helps with CVs, mock interviews and internship leads. You keep access to the careers portal after you finish.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Featured courses (cards built by js/home.js) -->
+    <section class="wrap section" id="featured">
+      <header class="section-head section-head--row">
+        <div>
+          <p class="eyebrow">Most popular this year</p>
+          <h2>Featured courses</h2>
+          <p>The three courses with the most applications for the January 2027 intake.</p>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="courses.html">View all 9 courses &rarr;</a>
+      </header>
+
+      <div class="course-grid" id="featured-courses"></div>
+      <noscript>
+        <p class="alert alert--warn">JavaScript is turned off, so the featured courses cannot load here. <a href="courses.html">Open the course catalogue</a> and turn on JavaScript to use it.</p>
+      </noscript>
+    </section>
+
+    <!-- Campus life -->
+    <section class="wrap section" id="campus">
+      <div class="campus-panel">
+        <figure class="campus-panel__media">
+          <img src="images/library.jpg" alt="The reading hall of the Northfield Tech library" width="1248" height="832" loading="lazy">
+        </figure>
+        <div class="campus-panel__content">
+          <p class="eyebrow">Campus life</p>
+          <h2>A campus built for focused learning</h2>
+          <p>Between classes you will find quiet corners, busy labs and people who share your interests. Come for a visit and see it yourself.</p>
+          <ul class="check-list">
+            <li>Library with 24,000 books and a digital reading room</li>
+            <li>Six computer labs and a maker studio</li>
+            <li>Design studio with a print and photography lab</li>
+            <li>Sports ground, gym and twelve student clubs</li>
+          </ul>
+          <a class="btn btn--primary btn--sm" href="contact.html">Book a campus visit</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="wrap section">
+      <div class="cta-band">
+        <div>
+          <h2>Your next chapter starts in January</h2>
+          <p>Applications for the 2027 intake are open now. It takes about ten minutes to apply online.</p>
+        </div>
+        <div class="cta-band__actions">
+          <a class="btn btn--amber" href="admissions.html#apply">Apply now</a>
+          <a class="btn btn--ghost-light" href="contact.html">Talk to admissions</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__grid">
+      <div>
+        <p class="site-footer__heading">Northfield Institute of Technology</p>
+        <p>A fictional institute created for the Web Development Internship final project. Nine courses in computing, business, design and engineering.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <p class="site-footer__heading">Explore</p>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="site-footer__heading">Contact</p>
+        <address>
+          14 College Road, Northfield,<br>
+          Gujarat 395001, India<br>
+          <a href="tel:+912615550142">+91 261 555 0142</a><br>
+          <a href="mailto:admissions@northfield.edu.in">admissions@northfield.edu.in</a>
+        </address>
+      </div>
+    </div>
+    <div class="wrap site-footer__bottom">
+      <p>&copy; 2026 Northfield Institute of Technology &middot; Fictional institute for coursework</p>
+      <p>Final project by San &middot; Web Development Internship &middot; Week 4</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/site.js" defer></script>
+  <script src="js/home.js" defer></script>
+</body>
+</html>

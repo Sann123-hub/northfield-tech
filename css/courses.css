@@ -1,0 +1,100 @@
+/* ==========================================================================
+   Week 4 Final Project: Northfield Tech — Online Course Website
+   courses.css — styles for courses.html only (filter toolbar, result bar,
+                 saved shortcut). Shared card styles live in base.css.
+   ========================================================================== */
+
+
+/* --------------------------------------------------------------------------
+   1. Filter toolbar
+   -------------------------------------------------------------------------- */
+.catalogue-tools {
+  margin-bottom: 1rem;
+}
+
+.catalogue-tools__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.9rem 1rem;
+}
+
+.catalogue-tools__row + .catalogue-tools__row {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.catalogue-tools__search {
+  flex: 2 1 280px;
+  min-width: 0;
+}
+
+.catalogue-tools__select {
+  flex: 1 1 175px;
+  min-width: 0;
+}
+
+.catalogue-tools__row--pills {
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+}
+
+.filter-pill--saved {
+  margin-left: auto;
+  border-color: var(--amber-500);
+  background-color: #fffaf0;
+  color: #7c4a03;
+}
+
+.filter-pill--saved:hover {
+  border-color: #d97706;
+  color: #7c4a03;
+}
+
+.filter-pill--saved.is-active {
+  border-color: var(--amber-500);
+  background-color: var(--amber-500);
+  color: var(--navy-900);
+}
+
+
+/* --------------------------------------------------------------------------
+   2. Result bar
+   -------------------------------------------------------------------------- */
+.results-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+  margin: 1.2rem 0 0.95rem;
+}
+
+.results-bar p {
+  margin: 0;
+  color: var(--navy-800);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+
+/* --------------------------------------------------------------------------
+   3. Responsive rules for the course catalogue
+   -------------------------------------------------------------------------- */
+@media (max-width: 640px) {
+  .catalogue-tools__search,
+  .catalogue-tools__select {
+    flex: 1 1 100%;
+  }
+
+  .catalogue-tools__row--pills {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .filter-pill--saved {
+    margin-left: 0;
+  }
+}

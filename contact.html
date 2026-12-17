@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<!--
+  Week 4 Final Project: Northfield Tech — Online Course Website
+  Contact page: contact details, a validated message form (js/contact.js) and
+  a frequently asked questions list built with native <details> elements.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Northfield Tech: address, phone number, email and office hours. Send a question to the admissions office or read the frequently asked questions.">
+  <title>Contact | Northfield Tech &mdash; Online Course Website</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true">N</span>
+        <span class="brand__text">Northfield Tech <small>Institute of Technology</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="courses.html">Courses</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a class="btn btn--amber btn--sm site-nav__cta" href="admissions.html#apply">Apply now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <div class="wrap">
+
+      <header class="page-head">
+        <p class="eyebrow">Contact us</p>
+        <h1>We are here to help</h1>
+        <p class="lead">
+          Ask about courses, fees, scholarships or a campus visit. The admissions office replies
+          within two working days.
+        </p>
+      </header>
+
+      <!-- Contact details -->
+      <section class="info-grid" aria-label="Contact details">
+
+        <article class="info-card">
+          <span class="info-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </span>
+          <h2>Visit us</h2>
+          <p>14 College Road, Northfield,<br>Gujarat 395001, India</p>
+          <p>Campus visits: Monday to Saturday, 10:00 am to 4:00 pm</p>
+        </article>
+
+        <article class="info-card">
+          <span class="info-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </span>
+          <h2>Call us</h2>
+          <p><a href="tel:+912615550142">+91 261 555 0142</a></p>
+          <p>Monday to Saturday, 9:00 am to 5:00 pm</p>
+        </article>
+
+        <article class="info-card">
+          <span class="info-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </span>
+          <h2>Email us</h2>
+          <p><a href="mailto:admissions@northfield.edu.in">admissions@northfield.edu.in</a></p>
+          <p>We reply within two working days</p>
+        </article>
+
+      </section>
+
+      <!-- Message form and FAQ -->
+      <div class="split contact-split">
+
+        <div class="split__wide">
+
+          <section class="form-card" id="contact" aria-labelledby="contact-form-title">
+            <h2 id="contact-form-title">Send a message</h2>
+            <p class="form-intro">
+              Fields marked with <span class="req">*</span> are required. This is a demo form for the
+              course project: it checks your message in the browser and does not send it to a server.
+            </p>
+
+            <form id="contact-form" novalidate>
+              <div class="form-grid">
+
+                <div class="field">
+                  <label for="contact-name">Your name <span class="req">*</span></label>
+                  <input class="input" id="contact-name" name="name" type="text" autocomplete="name" aria-describedby="contact-name-error">
+                  <p class="field__error" id="contact-name-error"></p>
+                </div>
+
+                <div class="field">
+                  <label for="contact-email">Email address <span class="req">*</span></label>
+                  <input class="input" id="contact-email" name="email" type="email" autocomplete="email" placeholder="name@example.com" aria-describedby="contact-email-error">
+                  <p class="field__error" id="contact-email-error"></p>
+                </div>
+
+                <div class="field field--full">
+                  <label for="contact-subject">Subject <span class="req">*</span></label>
+                  <select class="select" id="contact-subject" name="subject" aria-describedby="contact-subject-error">
+                    <option value="">Select a subject</option>
+                    <option value="Admissions">Admissions</option>
+                    <option value="Courses and fees">Courses and fees</option>
+                    <option value="Scholarships">Scholarships</option>
+                    <option value="Campus visit">Campus visit</option>
+                    <option value="Other">Other</option>
+                  </select>
+                  <p class="field__error" id="contact-subject-error"></p>
+                </div>
+
+                <div class="field field--full">
+                  <label for="contact-message">Your message <span class="req">*</span></label>
+                  <textarea class="textarea" id="contact-message" name="message" rows="5" aria-describedby="contact-message-hint contact-message-error"></textarea>
+                  <p class="field__hint" id="contact-message-hint">Write at least 10 characters. <span id="message-count">0 characters</span></p>
+                  <p class="field__error" id="contact-message-error"></p>
+                </div>
+
+              </div>
+
+              <div class="form-actions">
+                <button class="btn btn--primary" type="submit">Send message</button>
+                <button class="btn btn--quiet" type="button" id="contact-reset">Clear form</button>
+              </div>
+            </form>
+          </section>
+
+          <section class="form-card success-card" id="contact-success" hidden aria-labelledby="contact-success-title" tabindex="-1">
+            <span class="success-card__icon" aria-hidden="true">&#10003;</span>
+            <h2 id="contact-success-title">Message recorded</h2>
+            <p>
+              Thank you, <strong id="contact-success-name">friend</strong>. Your message about
+              <strong id="contact-success-subject">your question</strong> has been recorded in this demo.
+            </p>
+            <p class="field__hint">
+              In a real office, our team would reply within two working days. This static project does
+              not send form data anywhere.
+            </p>
+            <div class="btn-row">
+              <button class="btn btn--primary btn--sm" type="button" id="contact-again">Send another message</button>
+              <a class="btn btn--quiet btn--sm" href="admissions.html#apply">Apply for a course</a>
+            </div>
+          </section>
+
+        </div>
+
+        <aside class="card aside-faq" aria-labelledby="faq-title">
+          <h2 id="faq-title">Frequently asked questions</h2>
+
+          <div class="faq-list">
+            <details>
+              <summary>How do I apply for a course?</summary>
+              <p>Open the Admissions page and fill in the application form. Choose your course and intake, write a short note about your goals, and submit the form.</p>
+            </details>
+            <details>
+              <summary>Can I pay the course fee in instalments?</summary>
+              <p>Yes. Every course fee can be paid in two equal instalments: the first to confirm your seat and the second before the fourth week of classes.</p>
+            </details>
+            <details>
+              <summary>Do you offer scholarships?</summary>
+              <p>Yes. Students with strong academic results or from low-income families can apply for a fee waiver of up to 30%. Ask the admissions office for the form.</p>
+            </details>
+            <details>
+              <summary>Can I visit the campus before I apply?</summary>
+              <p>Yes. Campus visits run Monday to Saturday from 10:00 am to 4:00 pm. Call or email us to book a time, or use the form on this page.</p>
+            </details>
+            <details>
+              <summary>Will I get a certificate after the course?</summary>
+              <p>Yes. Every course ends with a final project. You receive a certificate from Northfield Tech when you complete the project and attend at least 80% of classes.</p>
+            </details>
+          </div>
+        </aside>
+
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__grid">
+      <div>
+        <p class="site-footer__heading">Northfield Institute of Technology</p>
+        <p>A fictional institute created for the Web Development Internship final project. Nine courses in computing, business, design and engineering.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <p class="site-footer__heading">Explore</p>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="site-footer__heading">Contact</p>
+        <address>
+          14 College Road, Northfield,<br>
+          Gujarat 395001, India<br>
+          <a href="tel:+912615550142">+91 261 555 0142</a><br>
+          <a href="mailto:admissions@northfield.edu.in">admissions@northfield.edu.in</a>
+        </address>
+      </div>
+    </div>
+    <div class="wrap site-footer__bottom">
+      <p>&copy; 2026 Northfield Institute of Technology &middot; Fictional institute for coursework</p>
+      <p>Final project by San &middot; Web Development Internship &middot; Week 4</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/site.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</body>
+</html>

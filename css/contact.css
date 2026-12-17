@@ -1,0 +1,99 @@
+/* ==========================================================================
+   Week 4 Final Project: Northfield Tech — Online Course Website
+   contact.css — styles for contact.html only (contact info cards, FAQ list).
+   Shared styles, including the success card, are in base.css.
+   ========================================================================== */
+
+
+/* --------------------------------------------------------------------------
+   1. Contact info cards
+   -------------------------------------------------------------------------- */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.1rem;
+  margin-bottom: 2.4rem;
+}
+
+.info-card {
+  min-width: 0;
+  padding: 1.3rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.info-card__icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 0.75rem;
+  border-radius: 12px;
+  background: var(--teal-100);
+  color: var(--teal-600);
+}
+
+.info-card h2 {
+  margin-bottom: 0.4rem;
+  font-size: 1.08rem;
+}
+
+.info-card p {
+  margin: 0 0 0.4rem;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+.info-card p:last-child {
+  margin-bottom: 0;
+}
+
+.info-card a {
+  font-weight: 700;
+  word-break: break-word;
+}
+
+
+/* --------------------------------------------------------------------------
+   2. FAQ list (native <details> elements, open and close without JavaScript)
+   -------------------------------------------------------------------------- */
+.aside-faq h2 {
+  font-size: 1.2rem;
+}
+
+.faq-list {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.faq-list details {
+  padding: 0.1rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #f8fafc;
+}
+
+.faq-list details[open] {
+  border-color: #bfe3dd;
+  background: #ffffff;
+}
+
+.faq-list summary {
+  padding: 0.68rem 0;
+  color: var(--navy-900);
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.faq-list summary:hover {
+  color: var(--teal-600);
+}
+
+.faq-list details p {
+  margin: 0 0 0.8rem;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
